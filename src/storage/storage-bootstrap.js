@@ -21,6 +21,7 @@
     privateSchoolMonthly: 'bq_private_school_monthly',
     homePlan: 'bq_home_plan',
     homeSavingsMode: 'bq_home_savings_mode',
+    mortgageCalculator: 'bq_mortgage_calculator_v1',
     incomePlan: 'bq_income_plan_v1',
     bonusRiskFactor: 'bq_bonus_risk_factor',
     budgetStart: 'bq_budget_start',
